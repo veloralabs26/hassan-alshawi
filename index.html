@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حسن الشاوي | رحّال على دراجة</title>
+<meta name="description" content="حسن الشاوي: سعودي يقطع القارات على دراجته. 27 ألف متابع على سناب، 6 رحلات و3 قارات. شراكات العلامات التجارية للرحلة القادمة من جدة إلى عسير.">
+<meta name="theme-color" content="#0d1c1e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="حسن الشاوي | رحّال على دراجة">
+<meta property="og:description" content="6 رحلات، 3 قارات، ويوميات مباشرة على سناب. كن شريك الرحلة القادمة.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1c1e'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23ff7a2a' stroke-width='6'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wdth,wght@62.5..100,300..900&family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Mona+Sans:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: one cinematic world: a rider moving through teal smoke and orange desert dust
+   IDEA: the whole site sits inside the same dust storm as the hero; every section floats on it
+   PICTURE: the real Hassan on his loaded bike; a blob reveals the same moment in his shemagh
+   COLOUR and TYPE: ink #0d1c1e, deep teal #1e3d3e, smoke #407672, sage #cdd6b8, dust orange #ff7a2a, amber #e9a24a; Noto Sans Arabic condensed black + Amiri accents + Aref Ruqaa scribbles
+   LAYOUT: dark throughout, glass cards, orange glows, pinned scroll moments, no hard colour breaks */
+:root{--ink:#0d1c1e;--deep:#1e3d3e;--teal:#295856;--smoke:#407672;--sage:#cdd6b8;--txt:#eef2ec;--acc:#ff7a2a;--amb:#e9a24a;--glass:rgba(238,242,236,.06);--gl:rgba(238,242,236,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:auto;background:var(--ink);overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--txt);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.d{font-family:"Noto Sans Arabic",sans-serif;font-weight:900;font-stretch:72%;line-height:1.1}
+.s{font-family:Amiri,serif;font-weight:400;color:var(--acc)}
+.tiny{font-family:"Mona Sans",sans-serif;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sage);opacity:.8}
+/* atmosphere layers shared by the whole page */
+.atmo{position:fixed;inset:0;z-index:0;background:url(img/smoke.jpg) center/cover;opacity:.22;filter:blur(2px) saturate(.9);transform:scaleX(-1)}
+.vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(8,18,20,.75) 100%)}
+#dust{position:fixed;inset:0;z-index:40;pointer-events:none;mix-blend-mode:screen;opacity:.8}
+.grain{position:fixed;inset:0;background-size:160px 160px;z-index:41;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1s steps(4) infinite}
+@keyframes gr{0%{background-position:0 0}25%{background-position:-40px 30px}50%{background-position:30px -20px}75%{background-position:-20px -40px}}
+main,footer{position:relative;z-index:2}
+section{position:relative}
+/* preloader */
+#pre{position:fixed;inset:0;z-index:100;background:var(--ink) url(img/smoke.jpg) center/cover;color:var(--txt);display:flex;flex-direction:column;justify-content:space-between;padding:28px clamp(16px,3vw,40px);transition:transform 1.1s cubic-bezier(.77,0,.18,1)}
+#pre::before{content:"";position:absolute;inset:0;background:rgba(13,28,30,.7)}
+#pre>*{position:relative}
+#pre.out{transform:translateY(-100%)}
+#pre .n{font-family:"Mona Sans";font-weight:900;font-stretch:75%;font-size:clamp(100px,20vw,300px);line-height:.8}
+#pre .bar{height:2px;background:rgba(238,242,236,.15);margin-top:16px}#pre .bar i{display:block;height:100%;width:0;background:var(--acc)}
+/* header */
+header{position:fixed;top:0;inset-inline:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(14px,2.4vw,32px);pointer-events:none}
+header>*{pointer-events:auto}
+.logo{text-decoration:none;line-height:.86;display:block}
+.logo b{display:block;font-family:"Noto Sans Arabic";font-weight:900;font-stretch:72%;font-size:24px}
+.logo span{display:block;font-family:Amiri;font-size:22px;color:var(--acc)}
+nav.top{display:flex;gap:26px;font-size:14px;font-weight:500}
+nav.top a{text-decoration:none;opacity:.85;transition:opacity .3s}nav.top a:hover{opacity:1;color:var(--acc)}
+.hb{display:flex;gap:8px}
+.wpill,.gpill{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;transition:transform .3s,background .3s;cursor:pointer;border:0;font-family:inherit}
+.wpill{background:#fff;color:var(--ink)}.gpill{background:var(--glass);border:1px solid rgba(238,242,236,.35);color:#fff;backdrop-filter:blur(10px)}
+.wpill:hover,.gpill:hover{transform:translateY(-3px)}.wpill:hover{background:var(--acc)}
+.sq{width:44px;height:44px;padding:0;justify-content:center}
+#menu{position:fixed;inset:0;z-index:55;background:rgba(13,28,30,.92);backdrop-filter:blur(14px);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;opacity:0;visibility:hidden;transition:.6s}
+#menu.on{opacity:1;visibility:visible}
+#menu a{text-decoration:none;font-size:clamp(44px,7vw,96px);line-height:1.15;transition:color .3s}
+#menu a:hover{color:var(--acc)}
+/* hero */
+.hero{height:100svh;min-height:660px;overflow:hidden;background:var(--ink) url(img/smoke.jpg) center/cover;cursor:crosshair}
+.hst{position:absolute;top:0;height:100%;aspect-ratio:1448/1086;left:50%;transform:translateX(-46%);pointer-events:none}
+.hl{position:absolute;inset:0;width:100%;height:100%}
+.hbg{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+#blob{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.hst:nth-of-type(2){z-index:1}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--ink));pointer-events:none;z-index:2}
+.ghost{position:absolute;inset:0;display:grid;place-items:center;font-family:"Noto Sans Arabic";font-weight:900;font-stretch:62.5%;font-size:min(48vw,80vh);line-height:1;color:rgba(238,242,236,.16);pointer-events:none;padding-bottom:6vh}
+.hcopy{position:absolute;z-index:3;inset:auto clamp(16px,3vw,44px) clamp(36px,7vh,70px);display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:flex-end;gap:24px;pointer-events:none}
+.hcopy>*{pointer-events:auto}
+.hcopy h1{margin:0;font-size:clamp(46px,6.2vw,100px);line-height:.98;text-shadow:0 8px 40px rgba(0,0,0,.45);text-align:left}
+.hside{max-width:320px}.hside p{margin:0 0 16px;font-size:15px;color:#e7eee9;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.hbtn{display:flex;gap:8px;flex-wrap:wrap}
+/* shared bits */
+.wrapx{padding:clamp(90px,11vw,170px) clamp(16px,3vw,44px)}
+.glass{background:var(--glass);border:1px solid var(--gl);border-radius:20px;backdrop-filter:blur(14px)}
+.glow{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;opacity:.55}
+.topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* marquee */
+.marq{height:100svh;min-height:640px;overflow:hidden}
+.marq .lab{position:absolute;top:15%;left:50%;transform:translateX(-50%);text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.ml{position:absolute;inset-inline:-40%;white-space:nowrap;text-align:center;pointer-events:none;font-size:clamp(64px,9.5vw,150px);line-height:1}
+.ml1{top:calc(50% - 1.05em)}.ml2{top:calc(50% - .02em)}
+.mc{position:absolute;top:50%;left:50%;width:min(30vw,380px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:18px;overflow:visible}
+.mc img{width:100%;height:100%;object-fit:cover;border-radius:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.mc svg{position:absolute;left:-55%;top:-45%;width:210%;height:190%;overflow:visible}
+/* manifesto */
+.mani{text-align:center}
+.mani .aw{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;margin-bottom:34px}
+.mani p{margin:0 auto;max-width:1060px;font-size:clamp(36px,5.2vw,80px);line-height:1.2}
+.mani .w{opacity:.12}
+/* collage */
+.coll{height:clamp(1600px,165vw,2150px);overflow:hidden}
+.ph{position:absolute;margin:0}
+.ph img{width:100%;object-fit:cover;border-radius:12px}
+.ph figcaption{margin-bottom:6px}
+.qt{position:absolute;font-family:Amiri;font-size:clamp(19px,1.7vw,25px);line-height:1.45;max-width:300px;padding:18px 20px}
+.qt svg{width:70px;margin-top:6px}
+/* split */
+.split{height:100svh;min-height:660px;overflow:hidden;display:grid;place-items:center}
+.split .bike{position:absolute;right:-12%;bottom:10%;width:min(46vw,660px);transition:transform 1s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.split .face{position:absolute;left:-12%;bottom:0;height:80%;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.split:has(.on:hover) .bike{transform:translateX(-6%) scale(1.04)}
+.split:has(.off:hover) .face{transform:translateX(5%) scale(1.04)}
+.tracks{position:relative;z-index:2;display:flex;gap:clamp(20px,4vw,60px);align-items:flex-start}
+.tr{text-decoration:none;text-align:center;display:flex;flex-direction:column;align-items:center;padding:24px 20px;width:min(23vw,300px)}
+.tr h2{margin:0;font-size:clamp(46px,6vw,98px);line-height:1}.tr h2 span{display:block}
+.tr p{font-size:13px;max-width:190px;margin:14px 0 12px;color:#cfd9d3}
+.go{width:34px;height:34px;border-radius:999px;background:#fff;color:var(--ink);display:grid;place-items:center;transition:transform .4s,background .4s}
+.tr:hover .go{transform:rotate(-45deg) scale(1.1);background:var(--acc)}
+.scrib{position:absolute;font-family:"Aref Ruqaa";color:var(--acc);font-size:clamp(60px,8vw,130px);transform:rotate(-10deg);pointer-events:none;line-height:1;z-index:3;text-shadow:0 10px 40px rgba(255,122,42,.35)}
+/* film */
+.film{height:340vh}
+.film .st{position:sticky;top:0;height:100svh;overflow:hidden}
+.film canvas{position:absolute;inset:0;width:100%;height:100%}
+.film .sh{position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0,transparent 22%,transparent 60%,rgba(13,28,30,.92))}
+.fcap{position:absolute;bottom:clamp(40px,9vh,90px);inset-inline:clamp(16px,4vw,60px);opacity:0;transform:translateY(20px);transition:opacity .35s,transform .5s}
+.fcap.on{opacity:1;transform:none}
+.fcap h3{margin:0;font-size:clamp(46px,7vw,110px)}
+.fcap p{margin:8px 0 0;font-size:clamp(14px,1.4vw,18px);max-width:34em;color:#dfe7e1}
+.fbar{position:absolute;bottom:0;inset-inline-start:0;height:3px;background:var(--acc);width:0}
+/* hall */
+.hh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:60px;position:relative;z-index:2}
+.hh h2{margin:0;font-size:clamp(42px,5vw,78px);line-height:1}
+.hh p{margin:0;max-width:340px;font-size:14px;color:#cfd9d3}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{position:relative;aspect-ratio:1/1.08;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px;transition:border-color .4s,background .4s,transform .5s}
+.card:nth-child(4n+2),.card:nth-child(4n+4){margin-top:46%;margin-bottom:-46%}
+.card:hover{border-color:rgba(255,122,42,.7);background:rgba(255,122,42,.07)}
+.card .stp{width:62%;aspect-ratio:1;border-radius:50%;border:2px dashed currentColor;display:grid;place-items:center;transform:rotate(-14deg);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.card:hover .stp{transform:rotate(0) scale(1.08)}
+.card .stp b{font-family:"Mona Sans";font-weight:900;font-stretch:75%;font-size:clamp(26px,3vw,46px)}
+.card .lb{position:absolute;bottom:12px;inset-inline:14px;display:flex;justify-content:space-between;font-size:12px}
+.card .lb i{font-style:normal;color:var(--acc)}
+.c-done{color:var(--amb)}.c-tbd{color:rgba(238,242,236,.25)}.c-next{color:var(--acc)}
+.card img{width:78%;filter:drop-shadow(0 18px 24px rgba(0,0,0,.5));transition:transform .7s}
+.card:hover img{transform:scale(1.06) rotate(-3deg)}
+.more{text-align:center;margin-top:150px;font-size:13px;color:#a9bbb4}
+/* partners */
+.part .scrib{top:2%;left:4%;font-size:clamp(70px,9vw,150px);opacity:.9}.part .hh p{position:relative;z-index:4}
+.logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:40px 0 46px;position:relative;z-index:2}
+.logos div{height:74px;border:1px dashed rgba(238,242,236,.22);border-radius:14px;display:grid;place-items:center;font-size:12px;color:#a9bbb4}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative;z-index:2}
+.pkg{padding:28px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .45s}
+.pkg:hover{transform:translateY(-8px);border-color:rgba(255,122,42,.6)}
+.pkg.big{background:linear-gradient(160deg,rgba(255,122,42,.22),rgba(255,122,42,.04));border-color:rgba(255,122,42,.45)}
+.pkg h3{margin:6px 0 0;font-family:"Noto Sans Arabic";font-stretch:75%;font-weight:900;font-size:28px;line-height:1.15}
+.pkg p{margin:8px 0 0;font-size:14px;color:#cfd9d3}
+.price{font-family:"Noto Sans Arabic";font-weight:900;font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px;position:relative;z-index:2}
+.stat{padding:20px}
+.stat b{display:block;font-family:"Mona Sans";font-stretch:75%;font-weight:900;font-size:clamp(28px,3.2vw,46px);line-height:1}
+.stat span{font-size:12px;color:#cfd9d3}
+.note{font-size:11px;color:#8fa59e;margin-top:12px}
+/* socials */
+.soc{text-align:center;overflow:hidden}
+.soc h2{margin:0;font-size:clamp(42px,5vw,78px);line-height:1}
+.fan{position:relative;height:clamp(320px,34vw,480px);margin-top:50px}
+.fan img{position:absolute;bottom:0;left:50%;width:clamp(150px,15vw,220px);aspect-ratio:3/4.4;object-fit:cover;border-radius:18px;border:1px solid rgba(238,242,236,.25);box-shadow:0 30px 50px -18px rgba(0,0,0,.7);transform-origin:50% 120%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+/* footer */
+footer{padding:clamp(20px,3vw,40px) clamp(10px,1.4vw,20px) 14px}
+.fcard{position:relative;overflow:hidden;padding:clamp(60px,7vw,100px) clamp(16px,3vw,40px) 0;text-align:center;min-height:90svh;display:flex;flex-direction:column;align-items:center;border-radius:28px;background:linear-gradient(180deg,rgba(30,61,62,.7),rgba(13,28,30,.9)),url(img/smoke.jpg) center/cover;border:1px solid var(--gl)}
+.fcard h2{margin:0;font-size:clamp(46px,6.4vw,104px);line-height:1;position:relative;z-index:2}
+.fcard .sig{position:absolute;top:3%;left:calc(50% - 300px);width:150px;transform:rotate(-8deg);z-index:3}
+.fcard .por{height:min(62svh,620px);width:auto;margin-top:auto;position:relative;z-index:1}
+.fcol{position:absolute;top:44%;display:flex;flex-direction:column;gap:4px;z-index:2}
+.fcol a{text-decoration:none;font-family:"Noto Sans Arabic";font-stretch:75%;font-weight:900;font-size:clamp(16px,1.6vw,22px);line-height:1.3}
+.fcol a:hover{color:var(--acc)}
+.fcol.r{right:clamp(16px,7vw,130px);text-align:right}.fcol.l{left:clamp(16px,7vw,130px);text-align:left}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 10px 4px;font-size:12px;color:#a9bbb4}
+.rv{opacity:0;transform:translateY(40px)}
+.snap{position:relative}
+.sgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:center;position:relative;z-index:2}
+.sbadge{display:inline-flex;align-items:center;gap:8px;background:#fffc00;color:#111;font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px}.sbadge svg{width:18px;height:18px}
+.sl h2{font-size:clamp(44px,6vw,96px);margin:18px 0 14px}.sl>p{color:#cfd9d3;max-width:46ch;line-height:1.8}
+.smet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:24px 0}
+.smet>div{border:1px solid var(--gl);border-radius:16px;padding:16px 18px;background:var(--glass)}
+.smet b{direction:ltr;unicode-bidi:isolate;display:block;font-family:"Mona Sans";font-stretch:75%;font-weight:900;font-size:clamp(28px,3vw,44px);color:#fffc00}.smet span{font-size:13px;color:#cfd9d3}
+.ypill{background:#fffc00;color:#111;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none;display:inline-flex;gap:6px}
+.phones{position:relative;height:min(78vh,640px)}
+.phone{position:absolute;width:44%;aspect-ratio:9/19;border-radius:28px;overflow:hidden;border:6px solid #0a1516;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.phone img{width:100%;height:100%;object-fit:cover}
+.p1{right:0;top:8%;transform:rotate(6deg)}.p2{right:28%;top:0;z-index:2}.p3{right:56%;top:10%;transform:rotate(-6deg)}
+.pbar{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px}.pbar i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.5)}.pbar i:first-child{background:#fff}
+.pcap{position:absolute;left:0;right:0;top:46%;text-align:center;background:rgba(0,0,0,.55);color:#fff;font-size:14px;padding:6px}
+.pviews{position:absolute;top:24px;right:12px;background:rgba(0,0,0,.6);color:#fffc00;font-family:"Mona Sans";font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px;direction:ltr}
+.pspon{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#fffc00;color:#111;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.chsnap{border-color:rgba(255,252,0,.45)}.chsnap .chi{color:#fffc00}
+@media(max-width:820px){.sgrid{grid-template-columns:minmax(0,1fr)}.phones{height:120vw}.chs{grid-template-columns:minmax(0,1fr)!important}}
+[hidden]{display:none!important}
+@media(max-width:820px){.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(rgba(13,28,30,0),rgba(13,28,30,.55) 35%,rgba(13,28,30,.95));z-index:4;pointer-events:none}.hcopy{z-index:5}}
+html[lang=en] .go svg,html[lang=en] .wpill span[aria-hidden]{display:inline-block;transform:scaleX(-1)}
+.lang{font-family:"Mona Sans";font-weight:700;font-size:13px;min-width:44px;justify-content:center}
+html[lang=en] body{font-family:"Mona Sans",system-ui,sans-serif}
+html[lang=en] .d{font-family:"Mona Sans";font-stretch:75%;letter-spacing:-.01em}
+html[lang=en] .s{font-family:"Amiri",serif;font-style:italic}
+html[lang=en] .scrib{font-family:"Amiri",serif;font-style:italic}
+html[lang=en] .ghost{font-family:"Mona Sans";font-stretch:75%}
+/* numbers, journeys, work, brands */
+#nums{padding-top:12vh;padding-bottom:6vh}
+.ngrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative;z-index:2}
+.nc{text-align:center;padding:22px 10px;border-inline-start:1px solid var(--gl)}.nc:first-child{border:0}
+.nc b{direction:ltr;unicode-bidi:isolate;display:block;font-family:"Mona Sans";font-stretch:75%;font-weight:900;font-size:clamp(34px,4.4vw,72px);line-height:1;color:var(--txt)}
+.nc:nth-child(2) b,.nc:nth-child(6) b{color:var(--acc)}
+.nc span{font-size:13px;color:#cfd9d3}
+.jrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,30%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none;position:relative;z-index:2}
+.jrow::-webkit-scrollbar{display:none}
+.jc{scroll-snap-align:start;text-decoration:none;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.jc:hover{transform:translateY(-8px);border-color:rgba(255,122,42,.6)}
+.jimg{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:20px 20px 0 0}
+.jimg img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.jc:hover .jimg img{transform:scale(1.06)}
+.jtag{position:absolute;top:12px;inset-inline-start:12px;background:var(--acc);color:var(--ink);font-weight:700;font-size:12px;padding:5px 12px;border-radius:999px}
+.jb{padding:18px 20px 22px}.jb h3{margin:0 0 6px;font-size:26px}.jb p{margin:0 0 10px;font-size:14px;color:#cfd9d3;line-height:1.6}
+.jnav{display:flex;gap:8px;margin-top:18px;justify-content:flex-end;position:relative;z-index:2}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative;z-index:2}
+.vc{text-decoration:none}.vimg{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--gl)}
+.vimg img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.vc:hover .vimg img{transform:scale(1.05)}
+.play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--ink);display:grid;place-items:center;font-size:18px;opacity:.9;transition:transform .4s,background .4s}
+.vc:hover .play{transform:scale(1.12);background:var(--acc)}
+.vt{display:flex;justify-content:space-between;gap:10px;padding:10px 4px;font-size:14px}.vt span{color:var(--acc);white-space:nowrap;font-size:13px}
+.chs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px;position:relative;z-index:2}
+.ch{text-decoration:none;padding:20px 22px;display:flex;flex-direction:column;gap:2px;transition:border-color .4s,transform .4s}.ch:hover{border-color:rgba(255,122,42,.6);transform:translateY(-4px)}
+.chi{font-family:"Mona Sans";font-weight:700;font-size:12px;letter-spacing:.06em;color:var(--acc)}.ch b{font-size:22px;font-family:"Noto Sans Arabic";font-stretch:75%;font-weight:900}.ch span:last-child{font-size:13px;color:#cfd9d3}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 26px;position:relative;z-index:2}
+.trust>div{padding:18px 20px;display:flex;flex-direction:column;gap:4px}.trust b{font-size:17px}.trust span{font-size:13px;color:#cfd9d3}
+.pk{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pkg{min-height:240px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0;position:relative;z-index:2}
+.steps>div{display:flex;flex-direction:column;gap:2px;padding:16px 0;border-top:1px solid var(--gl)}
+.steps i{font-style:normal;font-family:"Noto Sans Arabic";font-weight:900;color:var(--acc);font-size:26px}.steps b{font-size:18px}.steps span{font-size:13px;color:#cfd9d3}
+.cta{position:relative;z-index:2;padding:34px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;background:linear-gradient(120deg,rgba(255,122,42,.18),rgba(64,118,114,.12))}
+.ctap{width:100%;margin:0;color:#cfd9d3;font-size:15px;order:2}.cta .hbtn{order:3}.cta h3{margin:0;font-size:clamp(28px,3.4vw,48px)}.cta .note{width:100%;margin:0}
+@media(max-width:820px){.ngrid{grid-template-columns:repeat(3,minmax(0,1fr))}.nc:nth-child(4){border:0}.jrow{grid-auto-columns:82%}.vgrid,.chs,.trust{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){nav.top{display:none}}
+@media(max-width:820px){
+ .mc{width:62vw}.ml{font-size:58px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card:nth-child(n){margin:0}.card:nth-child(even){margin-top:30%;margin-bottom:-30%}
+ .pk,.stats{grid-template-columns:minmax(0,1fr)}.logos{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .coll{height:auto;padding:110px 16px 90px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+ .ph,.coll .qt{position:relative!important;inset:auto!important;width:auto!important;max-width:none}.coll .qt{grid-column:1/-1}
+ .tracks{flex-direction:column;gap:20px}.split{height:auto;padding:110px 16px 380px}.split .bike{width:100vw;right:-25%;bottom:0}.split .face{height:40%;left:-14%}.split .scrib{display:none}
+ .fcol{position:static;margin:16px 0;align-items:center;text-align:center!important}.fcard .por{height:52svh}
+ .hst{transform:translateX(-50%)}.hcopy{flex-direction:column;align-items:flex-start}.hcopy h1{font-size:50px;text-align:right}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="atmo" aria-hidden="true"></div><div class="vig" aria-hidden="true"></div>
+<canvas id="dust" aria-hidden="true"></canvas><div class="grain" aria-hidden="true"></div>
+
+<div id="pre" aria-hidden="true">
+<div style="display:flex;justify-content:space-between;font-size:13px"><span>حسن الشاوي</span><span style="font-family:'Mona Sans'">HASSAN ALSHAWI</span></div>
+<div><div class="n" id="pn">0</div><div class="bar"><i id="pb"></i></div></div>
+</div>
+
+<header id="hd">
+<a class="logo" href="#top" aria-label="Hassan Alshawi home"><b>حسن</b><span>الشاوي</span></a>
+<nav class="top" aria-label="Sections"><a href="#snap">سناب</a><a href="#journeys">الرحلات</a><a href="#work">أعماله</a><a href="#hall">جواز مولي</a><a href="#partners">للعلامات التجارية</a></nav>
+<div class="hb"><a class="gpill lang" id="lang" href="?lang=en" hreflang="en" lang="en">EN</a><a class="wpill" href="#partners">كن شريكاً</a><button class="gpill sq" id="mb" aria-label="Open menu" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5h12M2 11h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+</header>
+<nav id="menu" aria-label="Main">
+<a class="d" href="#top">الرئيسية</a>
+<a class="d" href="#snap">سناب</a>
+<a class="d" href="#journeys">الرحلات</a>
+<a class="d" href="#work">أعماله</a>
+<a class="d" href="#hall" data-en="Molly's <span class=&quot;s&quot;>passport</span>">جواز <span class="s">مولي</span></a>
+<a class="d" href="#partners">الشراكات</a>
+</nav>
+
+<main id="top">
+<section class="hero" id="hero">
+<div class="hst" id="hst"><img class="hl hbg" src="img/hero_bg.jpg" alt="" aria-hidden="true"></div>
+<div class="ghost" aria-hidden="true">حسن</div>
+<div class="hst"><img class="hl" id="himg" src="img/hero_rider.webp" alt="Hassan riding his loaded touring bike through orange dust"></div>
+<canvas id="blob" aria-hidden="true"></canvas>
+<div class="hcopy">
+<h1 class="d">رحلة أبعد<br>طريق أطول<br><span class="s">قصة حقيقية</span></h1>
+<div class="hside"><p>27 ألف متابع على سناب، 6 رحلات و3 قارات. سعودي يقطع العالم على دراجته ويحكي الطريق كما هو. حرّك المؤشر لترى مسار حسن كما يراه الطريق.</p><div class="hbtn"><a class="wpill" href="#partners">كن شريك الرحلة <span aria-hidden="true">←</span></a><a class="gpill" href="#journeys">شاهد الرحلات</a></div></div>
+</div>
+</section>
+
+<section class="marq" id="marq">
+<div class="glow" style="width:40vw;height:40vw;background:var(--acc);top:20%;left:30%;opacity:.18"></div>
+<div class="lab"><span class="tiny">رسالة من حسن</span></div>
+<div class="ml ml1 s" id="m1">من بلغراد إلى الدانوب، والقادم أبعد · من بلغراد إلى الدانوب، والقادم أبعد ·</div>
+<div class="ml ml2 d" id="m2">سعودي على دراجة · جدة إلى عسير · سعودي على دراجة · جدة إلى عسير ·</div>
+<div class="mc" id="mc"><img src="img/glasses_point.jpg" alt="Hassan in orange sunglasses pointing ahead">
+<svg viewBox="0 0 400 360" aria-hidden="true"><path id="sig" d="M40 300 C 90 250, 120 120, 170 60 C 150 140, 140 200, 150 250 C 175 170, 210 110, 250 80 C 235 150, 230 200, 240 240 C 270 180, 300 150, 340 140 C 300 200, 250 260, 120 300 C 230 280, 300 270, 370 262" fill="none" stroke="#ff7a2a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</section>
+
+<section class="mani wrapx">
+<div class="aw glass"><svg width="22" height="22" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 27c4-10 13-15 22-13 3 1 5 3 6 6l-5 1c3 2 4 5 2 8-3 6-11 9-18 6l-4 4-1-6c-2-1-3-4-2-6z" fill="none" stroke="#ff7a2a" stroke-width="2.6"/></svg><span class="tiny">حسن ومولي · على الطريق</span></div>
+<p class="d" id="mani" data-en="Crossed <span class=&quot;s&quot;>America</span> ocean to ocean, rode from Al-Ahsa to <span class=&quot;s&quot;>Bangkok</span>, and from Istanbul into Europe. He raises his flag at every border and films the road as it is. Next up: Jeddah to <span class=&quot;s&quot;>Asir</span>.">قطع <span class="s">أمريكا</span> من المحيط إلى المحيط، ومن الأحساء إلى <span class="s">بانكوك</span>، ومن إسطنبول نحو أوروبا. يرفع علمه عند كل حدود، ويصوّر الطريق كما هو. والرحلة القادمة من جدة إلى <span class="s">عسير</span>.</p>
+</section>
+
+<section class="snap wrapx" id="snap">
+<div class="glow" style="width:40vw;height:40vw;background:#fffc00;top:10%;right:-10%;opacity:.07"></div>
+<div class="sgrid">
+<div class="sl">
+<span class="sbadge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c3 0 5.3 2.3 5.3 5.4v2.3c.4.2.9.2 1.4 0 .5-.2 1 .2 1 .6 0 .5-.6.8-1.5 1.1-.3.1-.5.4-.4.7.7 1.7 2 3 3.6 3.4.3.1.4.4.2.7-.4.6-1.6.8-2.4 1-.2.4-.2 1-.6 1.1-.6.2-1.4-.2-2.4.1-1.2.4-2 1.9-4.2 1.9s-3-1.5-4.2-1.9c-1-.3-1.8.1-2.4-.1-.4-.1-.4-.7-.6-1.1-.8-.2-2-.4-2.4-1-.2-.3-.1-.6.2-.7 1.6-.4 2.9-1.7 3.6-3.4.1-.3-.1-.6-.4-.7-.9-.3-1.5-.6-1.5-1.1 0-.4.5-.8 1-.6.5.2 1 .2 1.4 0V7.4C6.7 4.3 9 2 12 2z"/></svg>سناب شات · المنصة الأساسية</span>
+<h2 class="d">الرحلة<br><span class="s">يوماً بيوم على سناب</span></h2>
+<p>هنا يتابع جمهور حسن الرحلة لحظة بلحظة: الطريق، التعب، الضيافة، والمفاجآت. قصة واحدة من قصصه تتجاوز 100 ألف مشاهدة، وهنا تعيش علامتك داخل يومياته.</p>
+<div class="smet">
+<div><b data-to="27" data-suf="K">27K</b><span>متابع على سناب</span></div>
+<div><b data-to="126" data-suf="K">126K</b><span>مشاهدة في آخر 28 يوماً</span></div>
+<div><b>+713%</b><span>نمو المشاهدات عن الفترة السابقة</span></div>
+<div><b data-to="164" data-suf="K">164K</b><span>مشاهدة لأعلى قصة (قهوة V60 على الطريق)</span></div>
+</div>
+<div class="hbtn"><a class="ypill" href="#snap">تابع حسن على سناب</a><a class="gpill" href="#partners">باقات سناب</a></div>
+<p class="note">من إحصاءات سناب الرسمية للحساب، آخر 28 يوماً حتى نوفمبر 2026. قصص التخييم والقهوة تجاوزت كل منها 100 ألف مشاهدة.</p>
+</div>
+<div class="phones" aria-hidden="true">
+<div class="phone p1"><img src="img/bridge_camp.jpg" alt=""><div class="pbar"><i></i><i></i><i></i></div><span class="pcap">التخييم على الطريق</span><span class="pviews">127K مشاهدة</span></div>
+<div class="phone p2"><img src="img/camp_coffee.jpg" alt=""><div class="pbar"><i></i><i></i><i></i></div><span class="pcap">قهوة V60 على الطريق</span><span class="pviews">164K مشاهدة</span><span class="pspon">مكان علامتك هنا</span></div>
+<div class="phone p3"><img src="img/flag_border.jpg" alt=""><div class="pbar"><i></i><i></i><i></i></div><span class="pcap">وصلنا الحدود</span></div>
+</div>
+</div>
+</section>
+<section class="nums wrapx" id="nums">
+<p class="tiny" style="text-align:center;position:relative;z-index:2;margin-bottom:10px">وأرشيف الرحلات الكامل على يوتيوب</p>
+<div class="ngrid">
+<div class="nc"><b data-to="8.6" data-dec="1" data-suf="K">0</b><span>مشترك على يوتيوب</span></div>
+<div class="nc"><b data-to="275" data-suf="K+">0</b><span>مشاهدة على القناة</span></div>
+<div class="nc"><b data-to="189">0</b><span>فيديو منشور</span></div>
+<div class="nc"><b data-to="6">0</b><span>رحلات طويلة</span></div>
+<div class="nc"><b data-to="3">0</b><span>قارات</span></div>
+<div class="nc"><b data-to="6600" data-comma="1">0</b><span>كم عبر أمريكا في رحلة واحدة</span></div>
+</div>
+<p class="note" style="text-align:center">أرقام يوتيوب العامة لقناة «حسن الشاوي» حتى نوفمبر 2026، دون تيك توك وإنستقرام.</p>
+</section>
+
+<section class="jour wrapx" id="journeys">
+<div class="hh"><h2 class="d" data-en="Journeys<br><span class=&quot;s&quot;>six journeys, three continents</span>">الرحلات<br><span class="s">ست رحلات، ثلاث قارات</span></h2><p>كل رحلة سلسلة كاملة على يوتيوب. اضغط أي رحلة لمشاهدتها.</p></div>
+<div class="jrow" id="jrow"><a class="jc glass" href="https://www.youtube.com/watch?v=YeQd0U4SpxY" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_us1.jpg" alt="" loading="lazy"><span class="jtag">أمريكا 1</span></div><div class="jb"><h3 class="d">أول رحلة بالدراجة</h3><p>من شراء الدراجة إلى رفع العلم السعودي في أوكلاهوما وأول 1000 كم.</p><span class="tiny">فلوق 44 إلى 55</span></div></a><a class="jc glass" href="https://www.youtube.com/watch?v=gteXoEkmB6Q" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_flag.jpg" alt="" loading="lazy"><span class="jtag">أمريكا 2</span></div><div class="jb"><h3 class="d">من كانساس إلى فلوريدا</h3><p>ميزوري، أركنساس، ألاباما، جورجيا، وحتى آخر يوم في فلوريدا.</p><span class="tiny">فلوق 57 إلى 70</span></div></a><a class="jc glass" href="https://www.youtube.com/watch?v=BHdQDGN5tJE" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_end.jpg" alt="" loading="lazy"><span class="jtag">أمريكا 3</span></div><div class="jb"><h3 class="d">من المحيط إلى المحيط</h3><p>6600 كم من الغرب إلى الشرق، 15 ولاية، من أوريغون إلى نيويورك.</p><span class="tiny">فلوق 72 إلى 105</span></div></a><a class="jc glass" href="https://www.youtube.com/watch?v=YX0ECtd2yQk" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_pk.jpg" alt="" loading="lazy"><span class="jtag">السعودية</span></div><div class="jb"><h3 class="d">رحلة المملكة</h3><p>جبال الطائف، استقبال الدوادمي، لقاء رحّال يمشي من باكستان إلى مكة، وحتى الرياض.</p><span class="tiny">فلوق 106 إلى 114</span></div></a><a class="jc glass" href="https://www.youtube.com/watch?v=Ud6U28nE__s" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_prince.jpg" alt="" loading="lazy"><span class="jtag">آسيا</span></div><div class="jb"><h3 class="d">من الأحساء إلى بانكوك</h3><p>انطلاق من أمير الأحساء، استقبال سفارة المملكة في سنغافورة، ماليزيا وتايلاند.</p><span class="tiny">فلوق 115 إلى 122</span></div></a><a class="jc glass" href="https://www.youtube.com/watch?v=Rn_h5ValO2M" target="_blank" rel="noopener"><div class="jimg"><img src="img/th/t_eu.jpg" alt="" loading="lazy"><span class="jtag">أوروبا 2025</span></div><div class="jb"><h3 class="d">من إسطنبول نحو برشلونة</h3><p>تركيا، بلغاريا، صربيا، النمسا، ووادي الدانوب. السلسلة تُنشر الآن.</p><span class="tiny">السلسلة الحالية</span></div></a></div>
+<div class="jnav"><button class="gpill sq" id="jp" aria-label="Previous journey">→</button><button class="gpill sq" id="jn" aria-label="Next journey">←</button></div>
+</section>
+
+
+<section class="coll" id="coll">
+<svg class="topo" data-n="20" data-c="rgba(233,162,74,.09)" aria-hidden="true"></svg>
+<div class="glow" style="width:36vw;height:36vw;background:var(--smoke);top:30%;right:10%;opacity:.35"></div>
+<figure class="ph" data-sp=".5" style="top:4%;left:12%;width:min(12vw,170px)"><figcaption class="tiny">صربيا · 2025</figcaption><img src="img/city_night.jpg" alt="Riding into a city at night" style="aspect-ratio:3/4"></figure>
+<div class="qt glass rv" style="top:5%;right:14%">10 دول، 3 قارات، والطريق مستمر.<svg viewBox="0 0 120 30" aria-hidden="true"><path d="M3 22c14-18 24 8 36-6s18-10 24 0 20-14 54-4" fill="none" stroke="#ff7a2a" stroke-width="2.4" stroke-linecap="round"/></svg><div class="tiny">من أمريكا إلى بانكوك إلى الدانوب</div></div>
+<figure class="ph" data-sp="1.1" style="top:13%;right:10%;width:min(30vw,420px)"><figcaption class="tiny">العلم على الحدود · سبتمبر 2025</figcaption><img src="img/flag_border.jpg" alt="Hassan with the Saudi flag at a border sign" style="aspect-ratio:1"></figure>
+<figure class="ph" data-sp=".7" style="top:17%;left:8%;width:min(16vw,220px)"><figcaption class="tiny">تحت الجسر</figcaption><img src="img/bridge_camp.jpg" alt="Camping under a bridge" style="aspect-ratio:4/5"></figure>
+<figure class="ph" data-sp="1.3" style="top:33%;left:30%;width:min(34vw,480px)"><figcaption class="tiny">وادي الدانوب · أكتوبر 2025</figcaption><img src="img/danube_valley.jpg" alt="Danube valley cycle path" style="aspect-ratio:16/11"></figure>
+<figure class="ph" data-sp=".4" style="top:40%;right:6%;width:min(13vw,180px)"><figcaption class="tiny">مولي</figcaption><img src="img/molly.jpg" alt="Molly on the handlebar" style="aspect-ratio:1"></figure>
+<figure class="ph" data-sp=".9" style="top:52%;left:4%;width:min(20vw,280px)"><figcaption class="tiny">حدود النمسا</figcaption><img src="img/austria_border.jpg" alt="Austria border sign in the rain" style="aspect-ratio:3/4"></figure>
+<figure class="ph" data-sp="1.2" style="top:58%;right:18%;width:min(32vw,460px)"><figcaption class="tiny">قهوة الصباح</figcaption><img src="img/camp_coffee.jpg" alt="Morning coffee at the tent" style="aspect-ratio:4/5"></figure>
+<div class="qt glass rv" style="top:76%;left:8%">من كاميرا حسن، من الطريق نفسه. بلا مؤثرات.<svg viewBox="0 0 120 30" aria-hidden="true"><path d="M3 22c14-18 24 8 36-6s18-10 24 0 20-14 54-4" fill="none" stroke="#ff7a2a" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+<figure class="ph" data-sp=".6" style="top:82%;right:46%;width:min(14vw,200px)"><figcaption class="tiny">طريق الغابة</figcaption><img src="img/forest_trail.jpg" alt="Forest trail" style="aspect-ratio:1"></figure>
+</section>
+
+<section class="split" id="split">
+<div class="glow" style="width:30vw;height:30vw;background:var(--acc);bottom:0;right:0;opacity:.25"></div>
+<div class="glow" style="width:30vw;height:30vw;background:var(--smoke);bottom:0;left:0;opacity:.45"></div>
+<img class="bike" src="img/bike.webp" alt="Hassan's loaded touring bike">
+<img class="face" src="img/bust.webp" alt="Hassan in his teal jacket and red neck gaiter">
+<div class="tracks">
+<a class="tr on glass" href="#film"><h2 class="d"><span class="s">على</span><span>الطريق</span></h2><p>أحدث الرحلات والحلقات والمسارات، مرحلة بمرحلة.</p><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 12 12"><path d="M10 6H2m3-3L2 6l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></a>
+<a class="tr off glass" href="#hall"><h2 class="d"><span class="s">خارج</span><span>الطريق</span></h2><p>المخيّم، القهوة، الناس، ومولي، وحياة حسن بعيداً عن الدراجة.</p><span class="go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 12 12"><path d="M10 6H2m3-3L2 6l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></a>
+</div>
+<div class="scrib" style="top:14%;left:50%;transform:translateX(-50%) rotate(-10deg)">يلّا</div>
+</section>
+
+<section class="film" id="film">
+<div class="st"><canvas id="fc" aria-label="Hassan riding along the Danube, moving with scroll"></canvas><div class="sh"></div>
+<div class="fcap" data-a="0" data-b=".34"><h3 class="d">الطريق</h3><p>مرّر ببطء، هذه لقطة حسن الحقيقية تتحرك إطاراً بإطار.</p></div>
+<div class="fcap" data-a=".36" data-b=".68"><h3 class="d">ومعه <span class="s">مولي</span></h3><p>رفيقة المقود في كل كيلومتر.</p></div>
+<div class="fcap" data-a=".7" data-b="1.01"><h3 class="d">التالي: <span class="s">عسير</span></h3><p>من الدانوب إلى جبال الجنوب.</p></div>
+<div class="fbar" id="fbar"></div></div>
+</section>
+
+<section class="hall wrapx" id="hall">
+<div class="glow" style="width:40vw;height:40vw;background:var(--teal);top:10%;left:20%;opacity:.4"></div>
+<div class="hh"><h2 class="d" data-en="Molly's<br><span class=&quot;s&quot;>passport</span>">جواز<br><span class="s">مولي</span></h2><p>مولي على مقود حسن في كل كيلومتر. كل دولة يعبرها حسن تحصل على ختم في جوازها.</p></div>
+<div class="grid" id="grid"></div>
+<p class="more">10 دول على الدراجة حتى الآن، والختم القادم من عسير.</p>
+</section>
+
+<section class="work wrapx" id="work">
+<div class="hh"><h2 class="d" data-en="His work<br><span class=&quot;s&quot;>most watched</span>">أعماله<br><span class="s">الأكثر مشاهدة</span></h2><p>سناب لليوميات المباشرة، ويوتيوب للحلقات الطويلة التي تبقى. هذه أكثر حلقاته مشاهدة على يوتيوب.</p></div>
+<div class="vgrid"><a class="vc" href="https://www.youtube.com/watch?v=cuPBjf_fCo4" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_th1.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>أنتبه من تايلاند</b><span>14 ألف مشاهدة</span></div></a><a class="vc" href="https://www.youtube.com/watch?v=BHdQDGN5tJE" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_end.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>نهاية رحلة أمريكا: 6600 كم</b><span>900 مشاهدة</span></div></a><a class="vc" href="https://www.youtube.com/watch?v=Lu56cLqbe04" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_sg.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>جمال شوارع سنغافورة</b><span>6 آلاف مشاهدة</span></div></a><a class="vc" href="https://www.youtube.com/watch?v=yeMJ_OR7mOQ" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_mt.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>مونتانا، من أجمل الولايات</b><span>5.2 ألف مشاهدة</span></div></a><a class="vc" href="https://www.youtube.com/watch?v=YeQd0U4SpxY" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_us1.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>أول يوم بالدراجة حول أمريكا</b><span>3.9 ألف مشاهدة</span></div></a><a class="vc" href="https://www.youtube.com/watch?v=Ud6U28nE__s" target="_blank" rel="noopener"><div class="vimg"><img src="img/th/t_prince.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div><div class="vt"><b>الانطلاق من أمير الأحساء</b><span>3.4 ألف مشاهدة</span></div></a></div>
+<div class="chs">
+<a class="ch glass chsnap" href="#snap"><span class="chi">Snapchat · الأعلى مشاهدة</span><b>حسن الشاوي</b><span>27 ألف متابع · 126 ألف مشاهدة شهرياً</span></a>
+<a class="ch glass" href="https://www.youtube.com/channel/UC_lNgn33ourml8tGwR63G6A" target="_blank" rel="noopener"><span class="chi">YouTube</span><b>حسن الشاوي</b><span>8.6 ألف مشترك · 189 فيديو · شورتس تصل إلى 9.7 ألف مشاهدة</span></a>
+<div class="ch glass"><span class="chi">TikTok</span><b>رحال حساوي</b><span>مقاطع قصيرة من الطريق</span></div>
+<a class="ch glass" href="https://www.instagram.com/hassanadv91/" target="_blank" rel="noopener"><span class="chi">Instagram</span><b>hassanadv91</b><span>صور ومقاطع من كل رحلة</span></a>
+</div>
+</section>
+
+<section class="part wrapx" id="partners">
+<div class="glow" style="width:44vw;height:44vw;background:var(--acc);top:0;left:-10%;opacity:.16"></div>
+<div class="scrib">شراكات</div>
+<div class="hh"><h2 class="d">ماذا نقدّم<br><span class="s">لعلامتك</span></h2><p>ظهور حقيقي داخل رحلة يتابعها الجمهور يوماً بيوم، لا إعلاناً منفصلاً يتخطاه المشاهد.</p></div>
+<div class="trust">
+<div class="glass"><b>انطلاق رسمي</b><span>رحلة آسيا انطلقت من أمير محافظة الأحساء</span></div>
+<div class="glass"><b>استقبال السفارات</b><span>سفارات المملكة استقبلت حسن في رحلاته</span></div>
+<div class="glass"><b>محتوى عربي أصيل</b><span>لهجة سعودية وجمهور خليجي مهتم بالسفر والرياضة</span></div>
+</div>
+<div class="pk">
+<div class="pkg glass big rv"><div><span class="tiny" style="color:var(--acc);opacity:1">الأكبر ظهوراً · للرحلة القادمة</span><h3>راعي يوميات سناب</h3><p>علامتك في قصص حسن اليومية طوال رحلة جدة إلى عسير: ذكر يومي، شعار على العُدّة، ورابط سحب للأعلى.</p></div></div>
+<div class="pkg glass rv"><div><h3>يوم على سناب</h3><p>يوم كامل من القصص برعايتك: منتجك في الاستخدام الحقيقي، وكود خصم تقيس به المبيعات.</p></div></div>
+<div class="pkg glass rv"><div><h3>سناب سبوتلايت</h3><p>مقاطع قصيرة مصممة للانتشار على سبوتلايت، تعاد على تيك توك وريلز.</p></div></div>
+<div class="pkg glass rv"><div><h3>عجلة التحديات على سناب</h3><p>الجمهور يصوّت من القصص، وعلامتك تظهر في كل لفّة وكل تحدٍّ.</p></div></div>
+<div class="pkg glass rv"><div><h3>الراعي الرسمي للسلسلة</h3><p>سناب ويوتيوب معاً: اسمك على السلسلة الكاملة، الدراجة، والخريطة المتحركة.</p></div></div>
+<div class="pkg glass rv"><div><h3>حملة الخير</h3><p>تضاعف علامتك تبرعات الجمهور لمشروع خيري موثّق عبر منصة إحسان، مع تحديث يومي على سناب.</p></div></div>
+</div>
+<div class="steps">
+<div><i>1</i><b>نسمعك</b><span>هدف علامتك وجمهورك</span></div>
+<div><i>2</i><b>نخطط</b><span>أين وكيف تظهر في الرحلة</span></div>
+<div><i>3</i><b>نصوّر</b><span>على الطريق، بأسلوب حسن وإفصاح إعلاني واضح</span></div>
+<div><i>4</i><b>نقيس</b><span>تقرير من إحصاءات سناب ويوتيوب بعد النشر</span></div>
+</div>
+<div class="cta glass" id="contact"><h3 class="d">جاهز تكون جزءاً من <span class="s">الرحلة القادمة؟</span></h3><p class="ctap">أرسل لنا هدف حملتك، ونرجع لك بعرض مخصص وأرقام سناب المحدّثة.</p><div class="hbtn"><a class="wpill" data-c="ig" href="https://ig.me/m/hassanadv91" target="_blank" rel="noopener">راسل حسن على إنستقرام</a><a class="gpill" data-c="mail" href="#" hidden>راسلنا بالبريد</a><a class="gpill" data-c="wa" href="#" hidden>واتساب</a></div></div>
+<p class="note">الأسعار حسب نطاق الحملة، وتُرسل مع العرض. كل محتوى إعلاني يحمل إفصاحاً واضحاً وفق أنظمة الإعلان في المملكة.</p>
+</section>
+
+<section class="soc wrapx">
+<h2 class="d">جديد حسن<br><span class="s">على السوشال</span></h2>
+<div class="fan" id="fan">
+<img src="img/hero_helmet.jpg" alt="Selfie riding by the river"><img src="img/camp_coffee.jpg" alt="Coffee at camp"><img src="img/flag_border.jpg" alt="Flag at the border"><img src="img/hero_shemagh.jpg" alt="Hassan in a shemagh"><img src="img/danube_valley.jpg" alt="Danube valley"><img src="img/glasses_point.jpg" alt="Orange sunglasses"><img src="img/city_night.jpg" alt="City at night">
+</div>
+</section>
+</main>
+
+<footer>
+<div class="fcard">
+<svg class="sig" viewBox="0 0 400 360" aria-hidden="true"><path d="M40 300 C 90 250, 120 120, 170 60 C 150 140, 140 200, 150 250 C 175 170, 210 110, 250 80 C 235 150, 230 200, 240 240 C 270 180, 300 150, 340 140 C 300 200, 250 260, 120 300 C 230 280, 300 270, 370 262" fill="none" stroke="#ff7a2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h2 class="d">دائماً <span class="s">على</span><br>الطريق.</h2>
+<div class="fcol r"><span class="tiny">الصفحات</span><a href="#top">الرئيسية</a><a href="#journeys">الرحلات</a><a href="#work">أعماله</a><a href="#hall">جواز مولي</a><a href="#partners" style="color:var(--acc)">الشراكات</a></div>
+<div class="fcol l"><span class="tiny">تابع حسن</span><a href="#snap">سناب شات</a><a href="https://www.youtube.com/channel/UC_lNgn33ourml8tGwR63G6A" target="_blank" rel="noopener">يوتيوب</a><a href="https://www.instagram.com/hassanadv91/" target="_blank" rel="noopener">إنستقرام</a></div>
+<img class="por" src="img/bust.webp" alt="Hassan in his teal jacket">
+</div>
+<div class="fbot"><span>© حسن الشاوي</span><a href="#contact" style="color:inherit">تواصل للشراكات</a><span style="font-family:'Mona Sans'">HASSAN ALSHAWI</span></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+/* i18n */
+const EN=new URLSearchParams(location.search).get('lang')==='en';
+const DICT={"حسن الشاوي": "Hassan Alshawi", "حسن": "Hassan", "الشاوي": "Alshawi", "سناب": "Snapchat", "الرحلات": "Journeys", "أعماله": "His work", "جواز مولي": "Molly's passport", "للعلامات التجارية": "For brands", "كن شريكاً": "Partner with us", "الرئيسية": "Home", "مولي": "Molly", "الشراكات": "Partnerships", "رحلة أبعد": "A longer ride", "طريق أطول": "A farther road", "قصة حقيقية": "A true story", "27 ألف متابع على سناب، 6 رحلات و3 قارات. سعودي يقطع العالم على دراجته ويحكي الطريق كما هو. حرّك المؤشر لترى مسار حسن كما يراه الطريق.": "27K Snapchat followers, 6 journeys, 3 continents. A Saudi crossing the world by bike and telling the road as it is. Move your cursor to see Hassan the way the road sees him.", "كن شريك الرحلة": "Partner on the next ride", "شاهد الرحلات": "Watch the journeys", "رسالة من حسن": "From Hassan", "من بلغراد إلى الدانوب، والقادم أبعد · من بلغراد إلى الدانوب، والقادم أبعد ·": "From Belgrade to the Danube, and further next · From Belgrade to the Danube, and further next ·", "سعودي على دراجة · جدة إلى عسير · سعودي على دراجة · جدة إلى عسير ·": "A Saudi on a bike · Jeddah to Asir · A Saudi on a bike · Jeddah to Asir ·", "حسن ومولي · على الطريق": "Hassan & Molly · on the road", "سناب شات · المنصة الأساسية": "Snapchat · main platform", "الرحلة": "The journey", "يوماً بيوم على سناب": "day by day on Snapchat", "هنا يتابع جمهور حسن الرحلة لحظة بلحظة: الطريق، التعب، الضيافة، والمفاجآت. قصة واحدة من قصصه تتجاوز 100 ألف مشاهدة، وهنا تعيش علامتك داخل يومياته.": "This is where Hassan's audience follows the ride moment by moment: the road, the fatigue, the hospitality and the surprises. A single story of his can pass 100K views, and this is where your brand lives inside his day.", "متابع على سناب": "Snapchat followers", "مشاهدة في آخر 28 يوماً": "views in the last 28 days", "نمو المشاهدات عن الفترة السابقة": "view growth vs the previous period", "مشاهدة لأعلى قصة (قهوة V60 على الطريق)": "views on his top story (V60 coffee on the road)", "تابع حسن على سناب": "Follow Hassan on Snapchat", "باقات سناب": "Snapchat packages", "من إحصاءات سناب الرسمية للحساب، آخر 28 يوماً حتى نوفمبر 2026. قصص التخييم والقهوة تجاوزت كل منها 100 ألف مشاهدة.": "From the account's official Snapchat insights, last 28 days to November 2026. His camping and coffee stories each passed 100K views.", "التخييم على الطريق": "Camping on the road", "127K مشاهدة": "127K views", "قهوة V60 على الطريق": "V60 coffee on the road", "164K مشاهدة": "164K views", "مكان علامتك هنا": "Your brand here", "وصلنا الحدود": "We reached the border", "وأرشيف الرحلات الكامل على يوتيوب": "and the full journey archive on YouTube", "مشترك على يوتيوب": "YouTube subscribers", "مشاهدة على القناة": "channel views", "فيديو منشور": "videos published", "رحلات طويلة": "long journeys", "قارات": "continents", "كم عبر أمريكا في رحلة واحدة": "km across America in one ride", "أرقام يوتيوب العامة لقناة «حسن الشاوي» حتى نوفمبر 2026، دون تيك توك وإنستقرام.": "Public YouTube figures for the Hassan Alshawi channel as of November 2026, excluding TikTok and Instagram.", "ست رحلات، ثلاث قارات": "six journeys, three continents", "كل رحلة سلسلة كاملة على يوتيوب. اضغط أي رحلة لمشاهدتها.": "Every journey is a full series on YouTube. Tap one to watch.", "أمريكا 1": "USA 1", "أول رحلة بالدراجة": "The first bike trip", "من شراء الدراجة إلى رفع العلم السعودي في أوكلاهوما وأول 1000 كم.": "From buying the bike to raising the Saudi flag in Oklahoma and the first 1,000 km.", "فلوق 44 إلى 55": "Vlogs 44 to 55", "أمريكا 2": "USA 2", "من كانساس إلى فلوريدا": "Kansas to Florida", "ميزوري، أركنساس، ألاباما، جورجيا، وحتى آخر يوم في فلوريدا.": "Missouri, Arkansas, Alabama, Georgia, all the way to the last day in Florida.", "فلوق 57 إلى 70": "Vlogs 57 to 70", "أمريكا 3": "USA 3", "من المحيط إلى المحيط": "Ocean to ocean", "6600 كم من الغرب إلى الشرق، 15 ولاية، من أوريغون إلى نيويورك.": "6,600 km west to east, 15 states, from Oregon to New York.", "فلوق 72 إلى 105": "Vlogs 72 to 105", "السعودية": "Saudi Arabia", "رحلة المملكة": "Across the Kingdom", "جبال الطائف، استقبال الدوادمي، لقاء رحّال يمشي من باكستان إلى مكة، وحتى الرياض.": "The Taif mountains, a welcome in Al-Dawadmi, meeting a traveller walking from Pakistan to Makkah, and on to Riyadh.", "فلوق 106 إلى 114": "Vlogs 106 to 114", "آسيا": "Asia", "من الأحساء إلى بانكوك": "Al-Ahsa to Bangkok", "انطلاق من أمير الأحساء، استقبال سفارة المملكة في سنغافورة، ماليزيا وتايلاند.": "A send-off from the Governor of Al-Ahsa, a reception at the Saudi embassy in Singapore, Malaysia and Thailand.", "فلوق 115 إلى 122": "Vlogs 115 to 122", "أوروبا 2025": "Europe 2025", "من إسطنبول نحو برشلونة": "Istanbul toward Barcelona", "تركيا، بلغاريا، صربيا، النمسا، ووادي الدانوب. السلسلة تُنشر الآن.": "Turkey, Bulgaria, Serbia, Austria and the Danube valley. The series is being published now.", "السلسلة الحالية": "Current series", "صربيا · 2025": "Serbia · 2025", "10 دول، 3 قارات، والطريق مستمر.": "10 countries, 3 continents, and the road goes on.", "من أمريكا إلى بانكوك إلى الدانوب": "From America to Bangkok to the Danube", "العلم على الحدود · سبتمبر 2025": "The flag at the border · September 2025", "تحت الجسر": "Under the bridge", "وادي الدانوب · أكتوبر 2025": "Danube valley · October 2025", "حدود النمسا": "The Austrian border", "قهوة الصباح": "Morning coffee", "من كاميرا حسن، من الطريق نفسه. بلا مؤثرات.": "From Hassan's own camera, on the road itself. No effects.", "طريق الغابة": "Forest trail", "على": "on the", "خارج": "off the", "الطريق": "road", "الطريق.": "road.", "دائماً": "Always", "أحدث الرحلات والحلقات والمسارات، مرحلة بمرحلة.": "The latest journeys, episodes and routes, stage by stage.", "المخيّم، القهوة، الناس، ومولي، وحياة حسن بعيداً عن الدراجة.": "Camp, coffee, people, Molly, and Hassan's life off the bike.", "يلّا": "Yalla", "مرّر ببطء، هذه لقطة حسن الحقيقية تتحرك إطاراً بإطار.": "Scroll slowly: this is Hassan's real footage, moving frame by frame.", "ومعه": "and with him", "رفيقة المقود في كل كيلومتر.": "his handlebar companion for every kilometre.", "التالي:": "Next:", "من الدانوب إلى جبال الجنوب.": "From the Danube to the southern mountains.", "مولي على مقود حسن في كل كيلومتر. كل دولة يعبرها حسن تحصل على ختم في جوازها.": "Molly rides on Hassan's handlebar for every kilometre. Every country he crosses earns a stamp in her passport.", "3 رحلات · 15 ولاية": "3 trips · 15 states", "رفيقة المقود": "Handlebar companion", "الطائف إلى الرياض": "Taif to Riyadh", "سنغافورة": "Singapore", "استقبال السفارة": "Embassy reception", "ماليزيا": "Malaysia", "رحلة آسيا": "The Asia ride", "تايلاند": "Thailand", "حتى بانكوك": "On to Bangkok", "تركيا": "Turkey", "انطلاق أوروبا": "Europe begins", "الدراجة": "The bike", "العُدّة كاملة": "The full kit", "بلغاريا": "Bulgaria", "اليوم 4 و5": "Days 4 and 5", "صربيا": "Serbia", "بلغراد": "Belgrade", "النمسا": "Austria", "عسير": "Asir", "وادي الدانوب": "Danube valley", "جدة ← عسير": "Jeddah → Asir", "الرحلة القادمة": "The next ride", "أمريكا": "USA", "10 دول على الدراجة حتى الآن، والختم القادم من عسير.": "10 countries by bike so far, and the next stamp comes from Asir.", "الأكثر مشاهدة": "most watched", "سناب لليوميات المباشرة، ويوتيوب للحلقات الطويلة التي تبقى. هذه أكثر حلقاته مشاهدة على يوتيوب.": "Snapchat for the live daily story, YouTube for the long episodes that last. These are his most-watched YouTube episodes.", "أنتبه من تايلاند": "Watch out in Thailand", "14 ألف مشاهدة": "14K views", "نهاية رحلة أمريكا: 6600 كم": "The end of the America ride: 6,600 km", "900 مشاهدة": "900 views", "جمال شوارع سنغافورة": "The streets of Singapore", "6 آلاف مشاهدة": "6K views", "مونتانا، من أجمل الولايات": "Montana, one of the most beautiful states", "5.2 ألف مشاهدة": "5.2K views", "أول يوم بالدراجة حول أمريكا": "Day one cycling around America", "3.9 ألف مشاهدة": "3.9K views", "الانطلاق من أمير الأحساء": "The send-off from the Governor of Al-Ahsa", "3.4 ألف مشاهدة": "3.4K views", "Snapchat · الأعلى مشاهدة": "Snapchat · most watched", "27 ألف متابع · 126 ألف مشاهدة شهرياً": "27K followers · 126K views a month", "8.6 ألف مشترك · 189 فيديو · شورتس تصل إلى 9.7 ألف مشاهدة": "8.6K subscribers · 189 videos · Shorts up to 9.7K views", "رحال حساوي": "Rahal Hasawi", "مقاطع قصيرة من الطريق": "Short clips from the road", "صور ومقاطع من كل رحلة": "Photos and clips from every journey", "شراكات": "Partners", "ماذا نقدّم": "What we offer", "لعلامتك": "your brand", "ظهور حقيقي داخل رحلة يتابعها الجمهور يوماً بيوم، لا إعلاناً منفصلاً يتخطاه المشاهد.": "Real presence inside a journey the audience follows day by day, not a separate ad viewers skip.", "انطلاق رسمي": "Official send-off", "رحلة آسيا انطلقت من أمير محافظة الأحساء": "The Asia ride was launched by the Governor of Al-Ahsa", "استقبال السفارات": "Embassy receptions", "سفارات المملكة استقبلت حسن في رحلاته": "Saudi embassies have welcomed Hassan on his journeys", "محتوى عربي أصيل": "Authentic Arabic content", "لهجة سعودية وجمهور خليجي مهتم بالسفر والرياضة": "Saudi dialect and a Gulf audience into travel and sport", "الأكبر ظهوراً · للرحلة القادمة": "Biggest exposure · next ride", "راعي يوميات سناب": "Snapchat daily-story sponsor", "علامتك في قصص حسن اليومية طوال رحلة جدة إلى عسير: ذكر يومي، شعار على العُدّة، ورابط سحب للأعلى.": "Your brand in Hassan's daily stories for the whole Jeddah to Asir ride: a daily mention, your logo on the kit, and a swipe-up link.", "يوم على سناب": "A day on Snapchat", "يوم كامل من القصص برعايتك: منتجك في الاستخدام الحقيقي، وكود خصم تقيس به المبيعات.": "A full day of stories sponsored by you: your product in real use, plus a discount code to measure sales.", "سناب سبوتلايت": "Snapchat Spotlight", "مقاطع قصيرة مصممة للانتشار على سبوتلايت، تعاد على تيك توك وريلز.": "Short clips built to travel on Spotlight, reposted to TikTok and Reels.", "عجلة التحديات على سناب": "The challenge wheel", "الجمهور يصوّت من القصص، وعلامتك تظهر في كل لفّة وكل تحدٍّ.": "The audience votes from the stories, and your brand appears on every spin and every challenge.", "الراعي الرسمي للسلسلة": "Official series sponsor", "سناب ويوتيوب معاً: اسمك على السلسلة الكاملة، الدراجة، والخريطة المتحركة.": "Snapchat and YouTube together: your name on the whole series, the bike and the animated map.", "حملة الخير": "Charity ride", "تضاعف علامتك تبرعات الجمهور لمشروع خيري موثّق عبر منصة إحسان، مع تحديث يومي على سناب.": "Your brand matches audience donations to a verified project on the Ehsan platform, with daily updates on Snapchat.", "نسمعك": "Listen", "هدف علامتك وجمهورك": "Your goal and your audience", "نخطط": "Plan", "أين وكيف تظهر في الرحلة": "Where and how you appear in the ride", "نصوّر": "Film", "على الطريق، بأسلوب حسن وإفصاح إعلاني واضح": "On the road, in Hassan's style, with clear ad disclosure", "نقيس": "Measure", "تقرير من إحصاءات سناب ويوتيوب بعد النشر": "A report from Snapchat and YouTube insights after posting", "جاهز تكون جزءاً من": "Ready to be part of", "الرحلة القادمة؟": "the next ride?", "أرسل لنا هدف حملتك، ونرجع لك بعرض مخصص وأرقام سناب المحدّثة.": "Send us your campaign goal and we'll come back with a tailored proposal and up-to-date Snapchat numbers.", "راسل حسن على إنستقرام": "Message Hassan on Instagram", "راسلنا بالبريد": "Email us", "واتساب": "WhatsApp", "الأسعار حسب نطاق الحملة، وتُرسل مع العرض. كل محتوى إعلاني يحمل إفصاحاً واضحاً وفق أنظمة الإعلان في المملكة.": "Pricing depends on campaign scope and comes with the proposal. All sponsored content carries clear ad disclosure under Saudi advertising rules.", "جديد حسن": "Hassan's latest", "على السوشال": "on social", "الصفحات": "Pages", "تابع حسن": "Follow Hassan", "سناب شات": "Snapchat", "يوتيوب": "YouTube", "إنستقرام": "Instagram", "© حسن الشاوي": "© Hassan Alshawi", "تواصل للشراكات": "Partnership enquiries"};
+function tr(root){if(!EN)return;(root||document.body).querySelectorAll('[data-en]').forEach(e=>{e.innerHTML=e.dataset.en;e.removeAttribute('data-en')});const w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT);const ns=[];let n;while(n=w.nextNode())ns.push(n);ns.forEach(n=>{const v=n.nodeValue,t=v.trim();if(t&&DICT[t]!==undefined)n.nodeValue=v.replace(t,DICT[t])});}
+if(EN){document.documentElement.lang='en';document.documentElement.dir='ltr';document.title='Hassan Alshawi | Saudi cycling traveller';const L=$('#lang');L.textContent='عربي';L.href='?';L.lang='ar';tr();}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$$('svg.topo').forEach((svg,k)=>{const W=1440,H=900,n=+svg.dataset.n,c=svg.dataset.c;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('preserveAspectRatio','none');let d='';
+ for(let i=0;i<n;i++){const y0=H*(i+.5)/n,a=16+(i*7+k*5)%34,f=.0035+((i+k)%4)*.0012,p=i*1.9+k;let s=`M-20 ${y0}`;
+  for(let x=0;x<=W+40;x+=24){const y=y0+Math.sin(x*f+p)*a+Math.sin(x*f*2.6+p*1.4)*a*.4;s+=` L${x} ${y.toFixed(1)}`}
+  d+=`<path d="${s}" fill="none" stroke="${c}" stroke-width="1"/>`}svg.innerHTML=d});
+
+/* dust particles over the whole page */
+const dc=$('#dust'),dx=dc.getContext('2d');let P=[];
+function dfit(){dc.width=innerWidth;dc.height=innerHeight;P=Array.from({length:Math.round(innerWidth/14)},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.4,vx:-(Math.random()*.5+.15),vy:(Math.random()-.5)*.25,a:Math.random()*.6+.2}))}
+dfit();addEventListener('resize',dfit);
+(function dl(){dx.clearRect(0,0,dc.width,dc.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<-5)p.x=dc.width+5;if(p.y<-5)p.y=dc.height+5;if(p.y>dc.height+5)p.y=-5;dx.globalAlpha=p.a;dx.fillStyle=p.r>1.6?'#ffb06a':'#ff7a2a';dx.beginPath();dx.arc(p.x,p.y,p.r,0,7);dx.fill()});if(!RM)requestAnimationFrame(dl)})();
+
+const stamps=[{c:'US',n:'أمريكا',s:'3 رحلات · 15 ولاية',k:'done'},{img:'img/molly3d.webp',n:'مولي',s:'رفيقة المقود'},{c:'SA',n:'السعودية',s:'الطائف إلى الرياض',k:'done'},{c:'SG',n:'سنغافورة',s:'استقبال السفارة',k:'done'},{c:'MY',n:'ماليزيا',s:'رحلة آسيا',k:'done'},{c:'TH',n:'تايلاند',s:'حتى بانكوك',k:'done'},{c:'TR',n:'تركيا',s:'انطلاق أوروبا',k:'done'},{img:'img/bike.webp',n:'الدراجة',s:'العُدّة كاملة'},{c:'BG',n:'بلغاريا',s:'اليوم 4 و5',k:'done'},{c:'RS',n:'صربيا',s:'بلغراد',k:'done'},{c:'AT',n:'النمسا',s:'وادي الدانوب',k:'done'},{c:'SA',n:'جدة ← عسير',s:'الرحلة القادمة',k:'next'}];
+$('#grid').innerHTML=stamps.map(t=>`<div class="card glass">${t.img?`<img src="${t.img}" alt="">`:`<div class="stp c-${t.k}"><b>${t.c}</b></div>`}<div class="lb"><span>${t.n}</span><i>${t.s}</i></div></div>`).join('');
+
+const mb=$('#mb'),menu=$('#menu');mb.addEventListener('click',()=>{const o=menu.classList.toggle('on');mb.setAttribute('aria-expanded',o)});
+$$('#menu a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('on');mb.setAttribute('aria-expanded',false)}));
+
+/* hero scan reveal */
+const hero=$('#hero'),cv=$('#blob'),cx=cv.getContext('2d'),under=new Image();under.src='img/hero_scan.webp';
+const IW=1448,IH=1086,PX=.58,PY=.40;let pts=[],auto=true,t0=performance.now();
+function fit(){const d=Math.min(devicePixelRatio||1,2);cv.width=hero.clientWidth*d;cv.height=hero.clientHeight*d}
+fit();addEventListener('resize',fit);
+function geo(){const W=hero.clientWidth,H=hero.clientHeight,r=$('#hst').getBoundingClientRect(),hr=hero.getBoundingClientRect();return{W,H,x:r.left-hr.left,y:r.top-hr.top,w:r.width,h:r.height}}
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();auto=false;pts.push({x:e.clientX-r.left,y:e.clientY-r.top,l:1})});
+function blob(t){const g=geo(),d=cv.width/(g.W||1);
+ if(auto&&!RM){const k=(t-t0)/1000;pts.push({x:g.x+g.w*(.57+Math.cos(k*1.1)*.07),y:g.y+g.h*(.2+Math.sin(k*1.7)*.1),l:1})}
+ cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);cx.setTransform(d,0,0,d,0,0);cx.globalCompositeOperation='source-over';cx.fillStyle='#000';
+ const R=Math.max(70,g.W*.1);pts.forEach(p=>{p.l-=.011;const r=R*Math.max(0,p.l)**.55;if(r>1){cx.beginPath();cx.arc(p.x,p.y,r,0,7);cx.fill()}});
+ pts=pts.filter(p=>p.l>0).slice(-160);
+ if(under.complete&&under.naturalWidth){cx.globalCompositeOperation='source-in';cx.drawImage(under,g.x,g.y,g.w,g.h)}
+ requestAnimationFrame(blob)}
+requestAnimationFrame(blob);
+
+/* film frames */
+const fc=$('#fc'),fx=fc.getContext('2d'),N=120,frames=[];let cur=-1,loaded=0;
+for(let i=1;i<=N;i++){const im=new Image();im.onload=()=>{loaded++;if(i===1)draw(0)};frames.push(im)}
+const fsrc=i=>'f1/'+String(i+1).padStart(3,'0')+'.webp';frames[0].src=fsrc(0);
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();frames.forEach((im,i)=>{if(i)im.src=fsrc(i)})}},{rootMargin:'1500px 0px'}).observe($('#film'));
+function draw(i){let im=frames[i];while(i>0&&!(im.complete&&im.naturalWidth))im=frames[--i];if(!im.naturalWidth)return;const d=Math.min(devicePixelRatio||1,2),W=fc.clientWidth*d,H=fc.clientHeight*d;if(fc.width!==W||fc.height!==H){fc.width=W;fc.height=H}const s=Math.max(W/im.naturalWidth,H/im.naturalHeight);fx.drawImage(im,(W-im.naturalWidth*s)/2,(H-im.naturalHeight*s)/2,im.naturalWidth*s,im.naturalHeight*s)}
+
+
+/* counters + journeys nav */
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;nio.unobserve(e.target);const el=e.target,to=+el.dataset.to,d=+(el.dataset.dec||0),suf=el.dataset.suf||'',t0=performance.now();(function u(t){const p=Math.min(1,(t-t0)/1600),v=to*(1-Math.pow(1-p,3));let x=v.toFixed(d);if(el.dataset.comma)x=Math.round(v).toLocaleString('en-US');el.textContent=x+suf;if(p<1)requestAnimationFrame(u)})(t0)}),{threshold:.5});
+$$('.nc b').forEach(b=>nio.observe(b));
+const jr=$('#jrow');const step=()=>jr.querySelector('.jc').offsetWidth+14;
+const sg=EN?-1:1;if(EN){$('#jn').textContent='→';$('#jp').textContent='←'}
+$('#jn').addEventListener('click',()=>jr.scrollBy({left:-step()*sg,behavior:'smooth'}));$('#jp').addEventListener('click',()=>jr.scrollBy({left:step()*sg,behavior:'smooth'}));
+/* fan */
+const fan=$$('#fan img'),fn=fan.length;function lay(sp){fan.forEach((im,i)=>{const o=i-(fn-1)/2;im.style.transform=`translateX(-50%) rotate(${o*sp}deg) translateY(${Math.abs(o)*6}px)`;im.style.zIndex=10-Math.abs(o)})}
+lay(9);$('#fan').addEventListener('pointerenter',()=>lay(14));$('#fan').addEventListener('pointerleave',()=>lay(9));
+
+/* preloader */
+const need=[$('#himg'),under];let shown=0;const pn=$('#pn'),pb=$('#pb');
+function done(){$('#pre').classList.add('out');setTimeout(()=>$('#pre').remove(),1200);intro()}
+(function tick(){const ok=need.filter(i=>i.complete).length/need.length;shown+=(ok*100-shown)*.07+.35;if(performance.now()>7000)shown=100;shown=Math.min(shown,100);pn.textContent=Math.floor(shown);pb.style.width=shown+'%';if(shown>=99.5)done();else requestAnimationFrame(tick)})();
+function intro(){if(!window.gsap)return;gsap.from('.hst',{y:80,opacity:0,duration:1.6,ease:'expo.out'});gsap.from('.hcopy>*',{y:50,opacity:0,stagger:.12,duration:1.3,ease:'expo.out',delay:.2});gsap.from('header>*',{y:-30,opacity:0,stagger:.08,duration:1.1,ease:'expo.out',delay:.25})}
+
+if(window.gsap&&window.ScrollTrigger){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis&&!RM){const lenis=new Lenis({lerp:.085});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&document.querySelector(t)){e.preventDefault();lenis.scrollTo(t)}}))}
+ const sc={scrub:1,start:'top bottom',end:'bottom top'};
+ gsap.to('.hst',{y:90,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:1}});
+ gsap.to('.ghost',{yPercent:30,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:1}});
+ gsap.to('.atmo',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'body',start:'top top',end:'bottom bottom',scrub:1}});
+ gsap.fromTo('#m1',{xPercent:-14},{xPercent:14,ease:'none',scrollTrigger:{trigger:'#marq',...sc}});
+ gsap.fromTo('#m2',{xPercent:14},{xPercent:-14,ease:'none',scrollTrigger:{trigger:'#marq',...sc}});
+ gsap.fromTo('#mc',{scale:.6,rotate:-8},{scale:1,rotate:0,ease:'none',scrollTrigger:{trigger:'#marq',start:'top bottom',end:'center center',scrub:1}});
+ const sg=$('#sig'),L=sg.getTotalLength();sg.style.strokeDasharray=L;
+ gsap.fromTo(sg,{strokeDashoffset:L},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#marq',start:'top 25%',end:'bottom 75%',scrub:1}});
+ const m=$('#mani'),parts=[];m.childNodes.forEach(n=>{if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(w=>{if(w.trim()){const s=document.createElement('span');s.className='w';s.textContent=w;parts.push(s)}else parts.push(document.createTextNode(w))})}else{n.classList.add('w');parts.push(n)}});
+ m.innerHTML='';parts.forEach(p=>m.appendChild(p));
+ gsap.to('#mani .w',{opacity:1,stagger:.08,ease:'none',scrollTrigger:{trigger:'#mani',start:'top 78%',end:'bottom 50%',scrub:1}});
+ $$('.ph').forEach(el=>{const s=+el.dataset.sp;gsap.fromTo(el,{y:s*180},{y:-s*180,ease:'none',scrollTrigger:{trigger:'#coll',...sc}})});
+ $$('.rv').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ gsap.from('.split .bike',{xPercent:30,opacity:0,ease:'none',scrollTrigger:{trigger:'#split',start:'top bottom',end:'center center',scrub:1}});
+ gsap.from('.split .face',{xPercent:-30,opacity:0,ease:'none',scrollTrigger:{trigger:'#split',start:'top bottom',end:'center center',scrub:1}});
+ gsap.from('.split .scrib',{scale:0,duration:1,ease:'back.out(2)',scrollTrigger:{trigger:'#split',start:'top 40%'}});
+ gsap.from('.phone',{y:120,opacity:0,stagger:.12,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.phones',start:'top 80%'}});
+ gsap.from('.jc',{y:80,opacity:0,stagger:.08,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:'#jrow',start:'top 85%'}});
+ gsap.from('.vc',{y:60,opacity:0,stagger:.06,duration:1,ease:'expo.out',scrollTrigger:{trigger:'.vgrid',start:'top 85%'}});
+ gsap.from('.card',{y:90,opacity:0,stagger:.07,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:'#grid',start:'top 85%'}});
+ gsap.from('.part .scrib',{scale:.4,rotate:-30,opacity:0,duration:1.2,ease:'back.out(1.6)',scrollTrigger:{trigger:'#partners',start:'top 60%'}});
+ gsap.from('#fan',{y:220,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:'#fan',start:'top 90%'}});
+ gsap.from('.fcard .por',{yPercent:30,ease:'none',scrollTrigger:{trigger:'footer',start:'top bottom',end:'bottom bottom',scrub:1}});
+ ScrollTrigger.create({trigger:'#film',start:'top top',end:'bottom bottom',onUpdate:s=>{const i=Math.min(N-1,Math.round(s.progress*(N-1)));if(i!==cur){draw(i);cur=i}$('#fbar').style.width=s.progress*100+'%';$$('.fcap').forEach(c=>c.classList.toggle('on',s.progress>=+c.dataset.a&&s.progress<+c.dataset.b))},onEnter:()=>$$('.fcap')[0].classList.add('on')});
+ addEventListener('resize',()=>{cur=-1;ScrollTrigger.refresh()});
+}else{$$('.rv,.w').forEach(e=>{e.style.opacity=1;e.style.transform='none'})}
+
+tr();
+}
+</script>
+</body>
+</html>
